@@ -1,0 +1,11 @@
+.header {
+  background-color: var(--yellow);
+}
+
+html[data-theme="light"] #light-mode-btn {
+  display: none;
+}
+
+html[data-theme="dark"] #dark-mode-btn {
+  display: none;
+}

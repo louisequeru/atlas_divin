@@ -12,3 +12,17 @@ img,
 video {
   display: block;
 }
+
+html {
+  --blue: #279ef8;
+  --yellow: #f8af27;
+  --green: #12965d;
+  --red: #f82727;
+}
+
+html[data-theme="dark"] {
+  --blue: #a3d7ff;
+  --yellow: #f7f43e;
+  --green: #76e5b5;
+  --red: #f8a7a7;
+}
