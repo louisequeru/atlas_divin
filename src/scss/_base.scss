@@ -6,6 +6,11 @@
 
 a {
   color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
 }
 
 img,
@@ -18,6 +23,10 @@ html {
   --yellow: #f8af27;
   --green: #12965d;
   --red: #f82727;
+  --grey-header: #bcbfc3;
+  --color-mode: #515050;
+  --color-mode-2: white;
+  --color-mode-3: black;
 }
 
 html[data-theme="dark"] {
@@ -25,4 +34,8 @@ html[data-theme="dark"] {
   --yellow: #f7f43e;
   --green: #76e5b5;
   --red: #f8a7a7;
+  --grey-header: #696a6c;
+  --color-mode: #fff;
+  --color-mode-2: #515050;
+  --color-mode-3: white;
 }

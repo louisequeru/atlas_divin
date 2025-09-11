@@ -1,0 +1,40 @@
+.filter-title {
+  color: var(--color-mode);
+  font-family: "Bubbler One";
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+filter {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.filter-button {
+  color: var(--color-mode-2);
+  font-family: "Caesar Dressing";
+  font-size: 20px;
+  display: flex;
+  padding: 12px 8px;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  border-radius: 8px;
+}
+
+.filter-blue {
+  background-color: var(--blue);
+}
+
+.filter-yellow {
+  background-color: var(--yellow);
+}
+
+.filter-green {
+  background-color: var(--green);
+}
+
+.filter-red {
+  background-color: var(--red);
+}

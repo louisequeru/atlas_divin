@@ -11,124 +11,158 @@
       href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap"
       rel="stylesheet"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bubbler+One&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div class="container header">
+    <div class="container">
       <div class="row">
         <header>
-          <div class="col-lg-3 col-sm-4">
-            <a href="">ATLAS DIVIN</a>
+          <div class="col-lg-3 col-4">
+            <a class="header-logo" href="">ATLAS DIVIN</a>
           </div>
-        </header>
-        <div class="col-lg-4 col-sm-3 offset-lg-5 offset-sm-0">
-          <header>
+          <div class="col-lg-4 col-3 offset-lg-5 offset-0">
             <nav>
-              <ul>
-                <li>
-                  <a href="">Mes favoris</a>
-                </li>
-                <li>
-                  <a href="">Dieu du jour</a>
-                </li>
-                <li>
-                  <a href="">Dieux populaires</a>
-                </li>
-              </ul>
-              <div>
+              <div class="header-desktop">
+                <ul class="header-list">
+                  <li>
+                    <a href="">Mes favoris</a>
+                  </li>
+                  <li>
+                    <a href="">Dieu du jour</a>
+                  </li>
+                  <li>
+                    <a href="">Dieux populaires</a>
+                  </li>
+                </ul>
+
                 <button
                   type="button"
                   id="dark-mode-btn"
                   class="header-dark-mode-btn"
                 >
-                  Passer au dark mode
+                  <img src="vectors/moon.svg" alt="mode sombre icon" />
                 </button>
                 <button
                   type="button"
                   id="light-mode-btn"
                   class="header-light-mode-btn"
                 >
-                  Passer au light mode
+                  <img src="vectors/sun-high.svg" alt="mode clair icon" />
                 </button>
               </div>
+
+              <div class="header-mobile">
+                <div class="header-burger">
+                  <img src="vectors/align-justified.svg" alt="burger menu" />
+                </div>
+
+                <div class="header-menu">
+                  <ul>
+                    <li>
+                      <a href="">Mes favoris</a>
+                    </li>
+                    <li>
+                      <a href="">Dieu du jour</a>
+                    </li>
+                    <li>
+                      <a href="">Dieux populaires</a>
+                    </li>
+                  </ul>
+                  <button
+                    type="button"
+                    id="dark-mode-btn"
+                    class="header-dark-mode-btn"
+                  >
+                    <img src="vectors/moon.svg" alt="mode sombre icon" />
+                  </button>
+                  <button
+                    type="button"
+                    id="light-mode-btn"
+                    class="header-light-mode-btn"
+                  >
+                    <img src="vectors/sun-high.svg" alt="mode clair icon" />
+                  </button>
+                </div>
+              </div>
             </nav>
-          </header>
-        </div>
+          </div>
+        </header>
       </div>
     </div>
 
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-5 col-sm-4 offset-lg-3 offset-sm-0">
-          <h1>Voir les dieux des panthéons</h1>
-        </div>
-      </div>
-    </div>
+    <main>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9 col-12 offset-lg-3 offset-0">
+            <h1>Voir les dieux des panthéons</h1>
+            <section>
+              <h2>Dieu du jour</h2>
+              <h3>Bacchus</h3>
+              <p>Dieu romain du vin</p>
+              <p>
+                Egalement Dieu de l'ivresse, des débordements, de la nature et
+                des festivités.
+              </p>
+              <p>
+                Bacchus est un dieu romain correspondant à Dionysos dans
+                la mythologie grecque. Les Romains utilisaient Bacchus comme un
+                autre nom de Liber Pater, un dieu latin de la fécondité.
+              </p>
+              <div class="section-info">
+                <p>En savoir plus</p>
+                <img
+                  src="vectors/arrow-narrow-right.svg"
+                  alt="learn more arrow"
+                />
+              </div>
+            </section>
+          </div>
 
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-9 col-sm-6 offset-lg-3 offset-sm-0">
-          <h2>Dieu du jour</h2>
-          <h3>Bacchus</h3>
-          <p>Dieu romain du vin</p>
-          <p>
-            Egalement Dieu de l'ivresse, des débordements, de la nature et des
-            festivités.
-          </p>
-          <p>
-            Bacchus est un dieu romain correspondant à Dionysos dans
-            la mythologie grecque. Les Romains utilisaient Bacchus comme un
-            autre nom de Liber Pater, un dieu latin de la fécondité.
-          </p>
-          <div class="day-info">
-            <p>En savoir plus</p>
-            <img src="vectors/arrow-narrow-right.svg" alt="learn more arrow" />
+          <div class="col-12 col-lg-3">
+            <p class="filter-title">Panthéons populaires</p>
+            <filter>
+              <div class="filter-button filter-blue">
+                <p>Panthéon Grec</p>
+                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+              </div>
+              <div class="filter-button filter-yellow">
+                <p>Panthéon égyptien</p>
+                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+              </div>
+              <div class="filter-button filter-green">
+                <p>Panthéon nordique</p>
+                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+              </div>
+              <div class="filter-button filter-red">
+                <p>Panthéon romain</p>
+                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+              </div>
+            </filter>
+          </div>
+          <div class="col-12 col-lg-9">
+            <div class="row">
+              <div class="col-lg-4 col-6">
+                <article>
+                  <img src="imgs/Dieux et déesses/athena.png" alt="Athéna" />
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">col</div>
+              <div class="col-lg-4 col-6">col</div>
+              <div class="col-lg-4 col-6">col</div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </main>
 
     <div class="container">
       <div class="row">
-        <div class="col-lg-2 col-sm-4">
-          <p>Panthéons populaires</p>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-sm-6">
-          <p>Panthéon Grec</p>
-          <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-sm-6">
-          <p>Panthéon égyptien</p>
-          <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-sm-6">
-          <p>Panthéon nordique</p>
-          <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-sm-6">
-          <p>Panthéon romain</p>
-          <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
-        </div>
-      </div>
-    </div>
-
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-3 col-sm-6">col</div>
-        <div class="col-lg-3 col-sm-6">col</div>
-      </div>
-    </div>
-
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-4">
+        <div class="col-4">
           <ul>
             <li>
               <a href="">Mes favoris</a>
@@ -144,7 +178,7 @@
             </li>
           </ul>
         </div>
-        <div class="col-sm-2">
+        <div class="col-2">
           <ul>
             <li>
               <a href="">

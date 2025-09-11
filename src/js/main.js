@@ -16,3 +16,11 @@ toggleLightModeBtn.addEventListener("click", function () {
   // l'attribut data-theme de la balise <html> prenne pour valeur "light"
   document.querySelector("html").setAttribute("data-theme", "light");
 });
+
+var burger = document.querySelector(".header-burger");
+var menu = document.querySelector(".header-menu");
+
+function toggleMenu() {
+  menu.classList.toggle("is-active");
+}
+burger.addEventListener("click", toggleMenu);
