@@ -18,7 +18,7 @@ toggleLightModeBtn.addEventListener("click", function () {
 });
 
 var burger = document.querySelector(".header-burger");
-var menu = document.querySelector(".header-menu");
+var menu = document.querySelector(".header-nav");
 
 function toggleMenu() {
   menu.classList.toggle("is-active");

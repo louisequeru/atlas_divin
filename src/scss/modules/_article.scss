@@ -1,0 +1,157 @@
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-mode-2);
+  margin-bottom: 20px;
+}
+
+@media (max-width: 992px) {
+  article {
+    margin-bottom: 12px;
+  }
+}
+
+article .article-greek {
+  border-radius: 8px;
+  border: 2px solid;
+  border-color: var(--blue);
+}
+
+article .article-egyptian {
+  border-radius: 8px;
+  border: 2px solid;
+  border-color: var(--yellow);
+}
+
+article .article-nordic {
+  border-radius: 8px;
+  border: 2px solid;
+  border-color: var(--green);
+}
+
+article .article-roman {
+  border-radius: 8px;
+  border: 2px solid;
+  border-color: var(--red);
+}
+
+.article-name-favourite {
+  display: flex;
+  max-width: 100%;
+  align-items: flex-start;
+  gap: 10px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.article-name-favourite img {
+  max-width: 100%;
+}
+
+.article-favourite {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.article-greek .article-favourite {
+  color: var(--blue);
+}
+
+.article-egyptian .article-favourite {
+  color: var(--yellow);
+}
+
+.article-nordic .article-favourite {
+  color: var(--green);
+}
+
+.article-roman .article-favourite {
+  color: var(--red);
+}
+
+.article-name {
+  font-family: "Caesar Dressing";
+  font-size: 20px;
+  display: flex;
+  padding: 8px 12px;
+  align-items: flex-start;
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  background-color: var(--color-mode-2);
+}
+
+.article-greek .article-name {
+  color: var(--blue);
+}
+
+.article-egyptian .article-name {
+  color: var(--yellow);
+}
+
+.article-nordic .article-name {
+  color: var(--green);
+}
+
+.article-roman .article-name {
+  color: var(--red);
+}
+
+.article-details {
+  display: flex;
+  padding: 12px;
+  flex-direction: column;
+  gap: 10px;
+  align-self: stretch;
+  background-color: var(--color-mode-2);
+}
+
+.article-pantheon-icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+  align-self: stretch;
+}
+
+.article-pantheon {
+  color: var(--color-mode);
+  font-family: "Bubbler One";
+  font-size: 20px;
+}
+
+.article-icon {
+  width: 24px;
+  height: 21.034px;
+}
+
+.article-greek .article-icon {
+  color: var(--blue);
+}
+
+.article-egyptian .article-icon {
+  color: var(--yellow);
+  margin-right: 15px;
+}
+
+.article-nordic .article-icon {
+  color: var(--green);
+  margin-right: -10px;
+}
+
+.article-roman .article-icon {
+  color: var(--red);
+  margin-right: -10px;
+}
+
+.article-function {
+  color: var(--color-mode);
+  font-family: "Bubbler One";
+  font-size: 16px;
+}

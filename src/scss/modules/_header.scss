@@ -1,5 +1,4 @@
 header {
-  background-color: var(--grey-header);
   font-family: "Bubbler One", sans-serif;
   font-size: 20px;
   display: flex;
@@ -8,13 +7,17 @@ header {
   justify-content: space-between;
   align-items: center;
   align-self: stretch;
-  position: fixed;
+  // position: fixed;
   color: var(--color-mode-3);
 }
 
+.header-color {
+  background-color: var(--grey-header);
+}
+
 @media (min-width: 992px) {
-  header {
-    position: static;
+  .header-burger {
+    opacity: 0;
   }
 }
 
@@ -26,60 +29,72 @@ html[data-theme="dark"] #dark-mode-btn {
   display: none;
 }
 
+.header-mobile {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .header-logo {
   font-family: "Caesar Dressing";
   font-size: 40px;
 }
 
-.header-desktop {
+.header-nav {
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: 32px;
+  position: relative;
+}
+
+.header-nav.is-active {
+  opacity: 1;
+  pointer-events: auto;
+  display: flex;
+}
+
+@media (max-width: 992px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: fixed;
+    background-color: var(--grey-header);
+  }
+
+  .header-nav {
+    opacity: 0;
+    display: none;
+    padding: 20px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+  }
+
+  .header-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
 }
 
 .header-list {
   display: flex;
-  flex-direction: row;
-  align-items: center;
   gap: 16px;
 }
 
-@media (max-width: 992px) {
-  .header-desktop {
-    display: none;
-  }
-}
-
 .header-burger {
-  position: fixed;
+  position: static;
   top: 20px;
   right: 20px;
   z-index: 1;
 }
 
-.header-menu {
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  padding: 50px;
-  background: #ccc;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s;
-}
-
-.header-menu.is-active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-@media (min-width: 992px) {
-  .header-mobile {
-    display: none;
-  }
+.header-burger:hover {
+  cursor: pointer;
 }
 
 button {
@@ -91,5 +106,6 @@ button {
   gap: 10px;
   border-radius: 4px;
   background-color: var(--color-mode);
-  border: var(--color-mode-3);
+  border: none;
+  color: var(--color-button);
 }

@@ -19,50 +19,62 @@
     />
   </head>
   <body>
-    <div class="container">
-      <div class="row">
-        <header>
-          <div class="col-lg-3 col-4">
-            <a class="header-logo" href="">ATLAS DIVIN</a>
-          </div>
-          <div class="col-lg-4 col-3 offset-lg-5 offset-0">
-            <nav>
-              <div class="header-desktop">
-                <ul class="header-list">
-                  <li>
-                    <a href="">Mes favoris</a>
-                  </li>
-                  <li>
-                    <a href="">Dieu du jour</a>
-                  </li>
-                  <li>
-                    <a href="">Dieux populaires</a>
-                  </li>
-                </ul>
-
-                <button
-                  type="button"
-                  id="dark-mode-btn"
-                  class="header-dark-mode-btn"
-                >
-                  <img src="vectors/moon.svg" alt="mode sombre icon" />
-                </button>
-                <button
-                  type="button"
-                  id="light-mode-btn"
-                  class="header-light-mode-btn"
-                >
-                  <img src="vectors/sun-high.svg" alt="mode clair icon" />
-                </button>
-              </div>
-
+    <div class="header-color">
+      <div class="container">
+        <div class="row">
+          <header>
+            <div class="col-lg-3 col-12">
               <div class="header-mobile">
+                <a class="header-logo" href="">ATLAS DIVIN</a>
                 <div class="header-burger">
-                  <img src="vectors/align-justified.svg" alt="burger menu" />
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="25"
+                    viewBox="0 0 24 25"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_57_2369)">
+                      <path
+                        d="M4 6.5H20"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M4 12.5H20"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M4 18.5H16"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_57_2369">
+                        <rect
+                          width="24"
+                          height="24"
+                          fill="white"
+                          transform="translate(0 0.5)"
+                        />
+                      </clipPath>
+                    </defs>
+                  </svg>
                 </div>
-
-                <div class="header-menu">
-                  <ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-6 offset-lg-5 offset-0">
+              <nav>
+                <div class="header-nav">
+                  <ul class="header-list">
                     <li>
                       <a href="">Mes favoris</a>
                     </li>
@@ -73,25 +85,134 @@
                       <a href="">Dieux populaires</a>
                     </li>
                   </ul>
+
                   <button
                     type="button"
                     id="dark-mode-btn"
                     class="header-dark-mode-btn"
                   >
-                    <img src="vectors/moon.svg" alt="mode sombre icon" />
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="25"
+                      viewBox="0 0 24 25"
+                      fill="none"
+                    >
+                      <g clip-path="url(#clip0_2047_122)">
+                        <path
+                          d="M12 3.5C12.132 3.5 12.263 3.5 12.393 3.5C11.1084 4.69371 10.2826 6.29984 10.0593 8.03922C9.83602 9.7786 10.2293 11.5412 11.1708 13.0207C12.1122 14.5002 13.5424 15.603 15.2126 16.1375C16.8829 16.6719 18.6876 16.6041 20.313 15.946C19.6878 17.4505 18.6658 18.757 17.3562 19.7263C16.0466 20.6955 14.4985 21.291 12.8769 21.4494C11.2554 21.6077 9.62129 21.323 8.14892 20.6254C6.67654 19.9278 5.42114 18.8437 4.51661 17.4886C3.61209 16.1335 3.09238 14.5583 3.01291 12.931C2.93345 11.3037 3.29721 9.6853 4.0654 8.24851C4.83359 6.81173 5.97739 5.61042 7.37479 4.77273C8.77219 3.93504 10.3708 3.49239 12 3.492V3.5Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2047_122">
+                          <rect
+                            width="24"
+                            height="24"
+                            fill="currentColor"
+                            transform="translate(0 0.5)"
+                          />
+                        </clipPath>
+                      </defs>
+                    </svg>
                   </button>
                   <button
                     type="button"
                     id="light-mode-btn"
                     class="header-light-mode-btn"
                   >
-                    <img src="vectors/sun-high.svg" alt="mode clair icon" />
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="25"
+                      viewBox="0 0 24 25"
+                      fill="none"
+                    >
+                      <g clip-path="url(#clip0_2047_1169)">
+                        <path
+                          d="M14.828 15.3281C15.2101 14.9591 15.5148 14.5177 15.7244 14.0297C15.9341 13.5417 16.0444 13.0168 16.049 12.4857C16.0537 11.9546 15.9525 11.4278 15.7513 10.9363C15.5502 10.4447 15.2532 9.99807 14.8776 9.6225C14.5021 9.24693 14.0554 8.94992 13.5639 8.74879C13.0723 8.54767 12.5456 8.44646 12.0144 8.45108C11.4833 8.45569 10.9584 8.56604 10.4704 8.77568C9.98241 8.98531 9.54103 9.29004 9.17204 9.67208C8.44341 10.4265 8.04023 11.4369 8.04935 12.4857C8.05846 13.5345 8.47914 14.5377 9.22077 15.2794C9.9624 16.021 10.9656 16.4417 12.0144 16.4508C13.0632 16.4599 14.0736 16.0567 14.828 15.3281V15.3281Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M6.34296 18.157L4.92896 19.571"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M6.34296 6.84296L4.92896 5.42896"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M17.657 6.84296L19.071 5.42896"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M17.657 18.157L19.071 19.571"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4 12.5H2"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M12 4.5V2.5"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M20 12.5H22"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M12 20.5V22.5"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2047_1169">
+                          <rect
+                            width="24"
+                            height="24"
+                            fill="white"
+                            transform="translate(0 0.5)"
+                          />
+                        </clipPath>
+                      </defs>
+                    </svg>
                   </button>
                 </div>
-              </div>
-            </nav>
-          </div>
-        </header>
+              </nav>
+            </div>
+          </header>
+        </div>
       </div>
     </div>
 
@@ -114,11 +235,45 @@
                 autre nom de Liber Pater, un dieu latin de la fécondité.
               </p>
               <div class="section-info">
-                <p>En savoir plus</p>
-                <img
-                  src="vectors/arrow-narrow-right.svg"
-                  alt="learn more arrow"
-                />
+                <a href=""><p>En savoir plus</p></a>
+                <a href=""
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_105_894)">
+                      <path
+                        d="M5 12H19"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 16L19 12"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 8L19 12"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_105_894">
+                        <rect width="24" height="24" fill="currentColor" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
               </div>
             </section>
           </div>
@@ -128,19 +283,159 @@
             <filter>
               <div class="filter-button filter-blue">
                 <p>Panthéon Grec</p>
-                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_99_2399)">
+                    <path
+                      d="M5 12H19"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 16L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 8L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_99_2399">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
               </div>
               <div class="filter-button filter-yellow">
                 <p>Panthéon égyptien</p>
-                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_99_2399)">
+                    <path
+                      d="M5 12H19"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 16L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 8L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_99_2399">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
               </div>
               <div class="filter-button filter-green">
                 <p>Panthéon nordique</p>
-                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_99_2399)">
+                    <path
+                      d="M5 12H19"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 16L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 8L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_99_2399">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
               </div>
               <div class="filter-button filter-red">
                 <p>Panthéon romain</p>
-                <img src="vectors/arrow-narrow-right.svg" alt="filter arrow" />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_99_2399)">
+                    <path
+                      d="M5 12H19"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 16L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M15 8L19 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_99_2399">
+                      <rect width="24" height="24" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
               </div>
             </filter>
           </div>
@@ -148,54 +443,660 @@
             <div class="row">
               <div class="col-lg-4 col-6">
                 <article>
-                  <img src="imgs/Dieux et déesses/athena.png" alt="Athéna" />
+                  <div class="article-greek">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/athena.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Athéna</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon grec</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="23"
+                            viewBox="0 0 24 23"
+                            fill="none"
+                          >
+                            <path
+                              d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse de la guerre</p>
+                    </div>
+                  </div>
                 </article>
               </div>
-              <div class="col-lg-4 col-6">col</div>
-              <div class="col-lg-4 col-6">col</div>
-              <div class="col-lg-4 col-6">col</div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-roman">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/mars.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Mars</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon romain</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="21"
+                            viewBox="0 0 14 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M6.87244 15.207L6.40857 15.1738C5.02841 15.0753 4.13599 14.418 3.5033 13.502L3.50134 13.499C3.03181 12.827 2.80229 11.8718 2.70642 10.7256C2.61096 9.58377 2.65276 8.3363 2.66736 7.10254C2.68166 5.89338 2.67055 4.68257 2.44568 3.70117C2.22657 2.74496 1.77337 1.88839 0.829468 1.51855C0.829387 1.51612 0.828491 1.51341 0.828491 1.51074V0.546875C1.27443 0.653533 1.61795 0.849922 1.89099 1.11133C2.22003 1.42643 2.47103 1.85715 2.6615 2.39453C3.0485 3.48656 3.14812 4.90103 3.23083 6.38574C3.3111 7.82642 3.37491 9.35213 3.73962 10.5176C3.92478 11.1092 4.20044 11.6544 4.63318 12.0596C5.0771 12.4751 5.65042 12.7085 6.35681 12.7314L6.87244 12.749V2.64258C6.87233 2.25945 6.72422 1.79402 6.35486 1.55664L6.35095 1.55371L5.30603 0.896484C5.30438 0.886972 5.30408 0.87683 5.30408 0.867188V0.523438H9.02478V0.867188C9.02478 0.87692 9.02256 0.886892 9.02087 0.896484L7.97693 1.55371L7.97302 1.55664C7.60384 1.79407 7.45555 2.25953 7.45544 2.64258V12.749L7.97205 12.7314C8.67834 12.7085 9.25081 12.475 9.6947 12.0596C10.1275 11.6544 10.4031 11.1092 10.5883 10.5176C10.953 9.35213 11.0168 7.82642 11.097 6.38574C11.1798 4.90102 11.2804 3.48657 11.6674 2.39453C11.8579 1.8571 12.1088 1.42643 12.4379 1.11133C12.711 0.84981 13.0542 0.652524 13.5004 0.545898V1.5332C13.5004 1.53598 13.4986 1.53853 13.4984 1.54102C12.5549 1.91098 12.1022 2.76763 11.8832 3.72363C11.6584 4.7049 11.6472 5.91506 11.6615 7.12402C11.6761 8.35781 11.7169 9.60521 11.6215 10.7471C11.5256 11.8935 11.2971 12.8494 10.8275 13.5215L10.8256 13.5244C10.1929 14.4404 9.30036 15.0977 7.92029 15.1963L7.45544 15.2295V18.3809C7.45547 18.7639 7.60384 19.2293 7.97302 19.4668V19.4678L7.97693 19.4697L9.02087 20.127C9.02258 20.1365 9.02476 20.1465 9.02478 20.1562V20.5H5.30408V20.1562C5.30409 20.1466 5.30436 20.1365 5.30603 20.127L6.35095 19.4697L6.35486 19.4668C6.72431 19.2294 6.87241 18.764 6.87244 18.3809V15.207Z"
+                              stroke="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu de la guerre</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-egyptian">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/ra.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Ra</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon égyptien</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="40"
+                            height="17"
+                            viewBox="0 0 40 17"
+                            fill="none"
+                          >
+                            <path
+                              d="M26.4968 16.0951C21.7747 16.0951 16.5768 14.2816 10.9858 10.6753C10.663 10.4673 10.5698 10.0367 10.7785 9.71388C10.9872 9.3911 11.4171 9.29718 11.7399 9.50658C18.5809 13.9184 24.7479 15.5351 30.069 14.3045C34.8732 13.1956 37.5883 10.0061 38.4266 8.86658C34.7041 4.6843 30.4975 2.47768 25.9166 2.30725C17.1722 1.98168 9.84282 9.23249 9.77047 9.30553C9.63969 9.43631 9.46229 9.51075 9.27725 9.51075H0.695655C0.311653 9.51075 0 9.1991 0 8.8151C0 8.4311 0.311653 8.11944 0.695655 8.11944H8.99273C10.3089 6.86657 17.342 0.598025 25.9577 0.916635C31.0902 1.10446 35.7587 3.60951 39.8325 8.36223C40.0273 8.5897 40.0551 8.91597 39.9007 9.17336C39.7789 9.37579 36.8481 14.1542 30.4105 15.6534C29.1465 15.9483 27.8408 16.0951 26.4968 16.0951Z"
+                              fill="currentColor"
+                            />
+                            <path
+                              d="M25.6842 3.24084C23.23 3.24084 21.2105 5.13024 20.9976 7.53025H22.4098C22.6185 5.90033 23.9987 4.63215 25.6842 4.63215C27.5131 4.63215 29.0011 6.12016 29.0011 7.94904C29.0011 9.77791 27.5131 11.2659 25.6842 11.2659C24.4634 11.2659 23.4067 10.5953 22.8307 9.61026H21.2849C21.959 11.3877 23.6738 12.6572 25.6842 12.6572C28.2804 12.6572 30.3924 10.5452 30.3924 7.94904C30.3924 5.35285 28.2804 3.24084 25.6842 3.24084Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu créateur</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-nordic">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/freya.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Freya</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon nordique</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="24"
+                            viewBox="0 0 14 24"
+                            fill="none"
+                          >
+                            <path
+                              d="M0.324908 23.8212C0.691787 24.1071 1.22464 24.0439 1.5129 23.6767L7.05976 16.6403L12.4814 23.6677C12.6474 23.8844 12.8978 23.9957 13.154 23.9957C13.3346 23.9957 13.5151 23.9385 13.6694 23.8212C14.0392 23.5383 14.1091 23.0116 13.8267 22.6414L8.13711 15.2769L13.7742 8.12615C14.0217 7.81015 14.013 7.36774 13.7539 7.06377L7.95949 0.295206C7.80226 0.111621 7.57514 0.00628534 7.33638 0.000266168C7.09471 -0.00575301 6.86468 0.0905539 6.69871 0.26511L0.441377 6.90727C0.158938 7.20823 0.135645 7.66569 0.386055 7.99373L5.99698 15.2679L0.179321 22.6414C-0.108942 23.0056 -0.0419716 23.5352 0.324908 23.8212ZM2.16513 7.53627L7.28688 2.10096L12.0185 7.62957L7.07432 13.8985L2.16513 7.53627Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse de la fertilité</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-nordic">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/loki.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Loki</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon nordique</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="24"
+                            viewBox="0 0 14 24"
+                            fill="none"
+                          >
+                            <path
+                              d="M0.324908 23.8212C0.691787 24.1071 1.22464 24.0439 1.5129 23.6767L7.05976 16.6403L12.4814 23.6677C12.6474 23.8844 12.8978 23.9957 13.154 23.9957C13.3346 23.9957 13.5151 23.9385 13.6694 23.8212C14.0392 23.5383 14.1091 23.0116 13.8267 22.6414L8.13711 15.2769L13.7742 8.12615C14.0217 7.81015 14.013 7.36774 13.7539 7.06377L7.95949 0.295206C7.80226 0.111621 7.57514 0.00628534 7.33638 0.000266168C7.09471 -0.00575301 6.86468 0.0905539 6.69871 0.26511L0.441377 6.90727C0.158938 7.20823 0.135645 7.66569 0.386055 7.99373L5.99698 15.2679L0.179321 22.6414C-0.108942 23.0056 -0.0419716 23.5352 0.324908 23.8212ZM2.16513 7.53627L7.28688 2.10096L12.0185 7.62957L7.07432 13.8985L2.16513 7.53627Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu du chaos</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-roman">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/fortuna.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Fortuna</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon romain</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="21"
+                            viewBox="0 0 14 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M6.87244 15.207L6.40857 15.1738C5.02841 15.0753 4.13599 14.418 3.5033 13.502L3.50134 13.499C3.03181 12.827 2.80229 11.8718 2.70642 10.7256C2.61096 9.58377 2.65276 8.3363 2.66736 7.10254C2.68166 5.89338 2.67055 4.68257 2.44568 3.70117C2.22657 2.74496 1.77337 1.88839 0.829468 1.51855C0.829387 1.51612 0.828491 1.51341 0.828491 1.51074V0.546875C1.27443 0.653533 1.61795 0.849922 1.89099 1.11133C2.22003 1.42643 2.47103 1.85715 2.6615 2.39453C3.0485 3.48656 3.14812 4.90103 3.23083 6.38574C3.3111 7.82642 3.37491 9.35213 3.73962 10.5176C3.92478 11.1092 4.20044 11.6544 4.63318 12.0596C5.0771 12.4751 5.65042 12.7085 6.35681 12.7314L6.87244 12.749V2.64258C6.87233 2.25945 6.72422 1.79402 6.35486 1.55664L6.35095 1.55371L5.30603 0.896484C5.30438 0.886972 5.30408 0.87683 5.30408 0.867188V0.523438H9.02478V0.867188C9.02478 0.87692 9.02256 0.886892 9.02087 0.896484L7.97693 1.55371L7.97302 1.55664C7.60384 1.79407 7.45555 2.25953 7.45544 2.64258V12.749L7.97205 12.7314C8.67834 12.7085 9.25081 12.475 9.6947 12.0596C10.1275 11.6544 10.4031 11.1092 10.5883 10.5176C10.953 9.35213 11.0168 7.82642 11.097 6.38574C11.1798 4.90102 11.2804 3.48657 11.6674 2.39453C11.8579 1.8571 12.1088 1.42643 12.4379 1.11133C12.711 0.84981 13.0542 0.652524 13.5004 0.545898V1.5332C13.5004 1.53598 13.4986 1.53853 13.4984 1.54102C12.5549 1.91098 12.1022 2.76763 11.8832 3.72363C11.6584 4.7049 11.6472 5.91506 11.6615 7.12402C11.6761 8.35781 11.7169 9.60521 11.6215 10.7471C11.5256 11.8935 11.2971 12.8494 10.8275 13.5215L10.8256 13.5244C10.1929 14.4404 9.30036 15.0977 7.92029 15.1963L7.45544 15.2295V18.3809C7.45547 18.7639 7.60384 19.2293 7.97302 19.4668V19.4678L7.97693 19.4697L9.02087 20.127C9.02258 20.1365 9.02476 20.1465 9.02478 20.1562V20.5H5.30408V20.1562C5.30409 20.1466 5.30436 20.1365 5.30603 20.127L6.35095 19.4697L6.35486 19.4668C6.72431 19.2294 6.87241 18.764 6.87244 18.3809V15.207Z"
+                              stroke="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse de la bonne fortune</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-greek">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/artemis.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Artémis</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon grec</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="23"
+                            viewBox="0 0 24 23"
+                            fill="none"
+                          >
+                            <path
+                              d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse de la chasse</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-egyptian">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/anubis.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Anubis</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon égyptien</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="40"
+                            height="17"
+                            viewBox="0 0 40 17"
+                            fill="none"
+                          >
+                            <path
+                              d="M26.4968 16.0951C21.7747 16.0951 16.5768 14.2816 10.9858 10.6753C10.663 10.4673 10.5698 10.0367 10.7785 9.71388C10.9872 9.3911 11.4171 9.29718 11.7399 9.50658C18.5809 13.9184 24.7479 15.5351 30.069 14.3045C34.8732 13.1956 37.5883 10.0061 38.4266 8.86658C34.7041 4.6843 30.4975 2.47768 25.9166 2.30725C17.1722 1.98168 9.84282 9.23249 9.77047 9.30553C9.63969 9.43631 9.46229 9.51075 9.27725 9.51075H0.695655C0.311653 9.51075 0 9.1991 0 8.8151C0 8.4311 0.311653 8.11944 0.695655 8.11944H8.99273C10.3089 6.86657 17.342 0.598025 25.9577 0.916635C31.0902 1.10446 35.7587 3.60951 39.8325 8.36223C40.0273 8.5897 40.0551 8.91597 39.9007 9.17336C39.7789 9.37579 36.8481 14.1542 30.4105 15.6534C29.1465 15.9483 27.8408 16.0951 26.4968 16.0951Z"
+                              fill="currentColor"
+                            />
+                            <path
+                              d="M25.6842 3.24084C23.23 3.24084 21.2105 5.13024 20.9976 7.53025H22.4098C22.6185 5.90033 23.9987 4.63215 25.6842 4.63215C27.5131 4.63215 29.0011 6.12016 29.0011 7.94904C29.0011 9.77791 27.5131 11.2659 25.6842 11.2659C24.4634 11.2659 23.4067 10.5953 22.8307 9.61026H21.2849C21.959 11.3877 23.6738 12.6572 25.6842 12.6572C28.2804 12.6572 30.3924 10.5452 30.3924 7.94904C30.3924 5.35285 28.2804 3.24084 25.6842 3.24084Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu funéraire</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-greek">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/zeus.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Zeus</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon grec</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="23"
+                            viewBox="0 0 24 23"
+                            fill="none"
+                          >
+                            <path
+                              d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu du ciel</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-roman">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/lucifer.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Lucifer</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon romain</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="21"
+                            viewBox="0 0 14 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M6.87244 15.207L6.40857 15.1738C5.02841 15.0753 4.13599 14.418 3.5033 13.502L3.50134 13.499C3.03181 12.827 2.80229 11.8718 2.70642 10.7256C2.61096 9.58377 2.65276 8.3363 2.66736 7.10254C2.68166 5.89338 2.67055 4.68257 2.44568 3.70117C2.22657 2.74496 1.77337 1.88839 0.829468 1.51855C0.829387 1.51612 0.828491 1.51341 0.828491 1.51074V0.546875C1.27443 0.653533 1.61795 0.849922 1.89099 1.11133C2.22003 1.42643 2.47103 1.85715 2.6615 2.39453C3.0485 3.48656 3.14812 4.90103 3.23083 6.38574C3.3111 7.82642 3.37491 9.35213 3.73962 10.5176C3.92478 11.1092 4.20044 11.6544 4.63318 12.0596C5.0771 12.4751 5.65042 12.7085 6.35681 12.7314L6.87244 12.749V2.64258C6.87233 2.25945 6.72422 1.79402 6.35486 1.55664L6.35095 1.55371L5.30603 0.896484C5.30438 0.886972 5.30408 0.87683 5.30408 0.867188V0.523438H9.02478V0.867188C9.02478 0.87692 9.02256 0.886892 9.02087 0.896484L7.97693 1.55371L7.97302 1.55664C7.60384 1.79407 7.45555 2.25953 7.45544 2.64258V12.749L7.97205 12.7314C8.67834 12.7085 9.25081 12.475 9.6947 12.0596C10.1275 11.6544 10.4031 11.1092 10.5883 10.5176C10.953 9.35213 11.0168 7.82642 11.097 6.38574C11.1798 4.90102 11.2804 3.48657 11.6674 2.39453C11.8579 1.8571 12.1088 1.42643 12.4379 1.11133C12.711 0.84981 13.0542 0.652524 13.5004 0.545898V1.5332C13.5004 1.53598 13.4986 1.53853 13.4984 1.54102C12.5549 1.91098 12.1022 2.76763 11.8832 3.72363C11.6584 4.7049 11.6472 5.91506 11.6615 7.12402C11.6761 8.35781 11.7169 9.60521 11.6215 10.7471C11.5256 11.8935 11.2971 12.8494 10.8275 13.5215L10.8256 13.5244C10.1929 14.4404 9.30036 15.0977 7.92029 15.1963L7.45544 15.2295V18.3809C7.45547 18.7639 7.60384 19.2293 7.97302 19.4668V19.4678L7.97693 19.4697L9.02087 20.127C9.02258 20.1365 9.02476 20.1465 9.02478 20.1562V20.5H5.30408V20.1562C5.30409 20.1466 5.30436 20.1365 5.30603 20.127L6.35095 19.4697L6.35486 19.4668C6.72431 19.2294 6.87241 18.764 6.87244 18.3809V15.207Z"
+                              stroke="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Dieu des étoiles</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-nordic">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/hel.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Hel</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon nordique</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="14"
+                            height="24"
+                            viewBox="0 0 14 24"
+                            fill="none"
+                          >
+                            <path
+                              d="M0.324908 23.8212C0.691787 24.1071 1.22464 24.0439 1.5129 23.6767L7.05976 16.6403L12.4814 23.6677C12.6474 23.8844 12.8978 23.9957 13.154 23.9957C13.3346 23.9957 13.5151 23.9385 13.6694 23.8212C14.0392 23.5383 14.1091 23.0116 13.8267 22.6414L8.13711 15.2769L13.7742 8.12615C14.0217 7.81015 14.013 7.36774 13.7539 7.06377L7.95949 0.295206C7.80226 0.111621 7.57514 0.00628534 7.33638 0.000266168C7.09471 -0.00575301 6.86468 0.0905539 6.69871 0.26511L0.441377 6.90727C0.158938 7.20823 0.135645 7.66569 0.386055 7.99373L5.99698 15.2679L0.179321 22.6414C-0.108942 23.0056 -0.0419716 23.5352 0.324908 23.8212ZM2.16513 7.53627L7.28688 2.10096L12.0185 7.62957L7.07432 13.8985L2.16513 7.53627Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse des enfers</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-6">
+                <article>
+                  <div class="article-egyptian">
+                    <div class="article-name-favourite">
+                      <img src="imgs/dieux_deesses/isis.png" alt="" />
+                      <div class="article-favourite">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.37868 2.37868C5.94129 1.81607 6.70435 1.5 7.5 1.5H16.5C17.2956 1.5 18.0587 1.81607 18.6213 2.37868C19.1839 2.94129 19.5 3.70435 19.5 4.5V21.75C19.5 22.0453 19.3267 22.3132 19.0572 22.4342C18.7878 22.5552 18.4725 22.5068 18.2517 22.3106L12 16.7535L5.74827 22.3106C5.52753 22.5068 5.21218 22.5552 4.94276 22.4342C4.67333 22.3132 4.5 22.0453 4.5 21.75V4.5C4.5 3.70435 4.81607 2.94129 5.37868 2.37868ZM7.5 3C7.10218 3 6.72064 3.15804 6.43934 3.43934C6.15804 3.72064 6 4.10218 6 4.5V20.0799L11.5017 15.1894C11.7859 14.9369 12.2141 14.9369 12.4983 15.1894L18 20.0799V4.5C18 4.10218 17.842 3.72064 17.5607 3.43934C17.2794 3.15804 16.8978 3 16.5 3H7.5Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                      <p class="article-name">Isis</p>
+                    </div>
+                    <div class="article-details">
+                      <div class="article-pantheon-icon">
+                        <p class="article-pantheon">Panthéon égyptien</p>
+                        <div class="article-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="40"
+                            height="17"
+                            viewBox="0 0 40 17"
+                            fill="none"
+                          >
+                            <path
+                              d="M26.4968 16.0951C21.7747 16.0951 16.5768 14.2816 10.9858 10.6753C10.663 10.4673 10.5698 10.0367 10.7785 9.71388C10.9872 9.3911 11.4171 9.29718 11.7399 9.50658C18.5809 13.9184 24.7479 15.5351 30.069 14.3045C34.8732 13.1956 37.5883 10.0061 38.4266 8.86658C34.7041 4.6843 30.4975 2.47768 25.9166 2.30725C17.1722 1.98168 9.84282 9.23249 9.77047 9.30553C9.63969 9.43631 9.46229 9.51075 9.27725 9.51075H0.695655C0.311653 9.51075 0 9.1991 0 8.8151C0 8.4311 0.311653 8.11944 0.695655 8.11944H8.99273C10.3089 6.86657 17.342 0.598025 25.9577 0.916635C31.0902 1.10446 35.7587 3.60951 39.8325 8.36223C40.0273 8.5897 40.0551 8.91597 39.9007 9.17336C39.7789 9.37579 36.8481 14.1542 30.4105 15.6534C29.1465 15.9483 27.8408 16.0951 26.4968 16.0951Z"
+                              fill="currentColor"
+                            />
+                            <path
+                              d="M25.6842 3.24084C23.23 3.24084 21.2105 5.13024 20.9976 7.53025H22.4098C22.6185 5.90033 23.9987 4.63215 25.6842 4.63215C27.5131 4.63215 29.0011 6.12016 29.0011 7.94904C29.0011 9.77791 27.5131 11.2659 25.6842 11.2659C24.4634 11.2659 23.4067 10.5953 22.8307 9.61026H21.2849C21.959 11.3877 23.6738 12.6572 25.6842 12.6572C28.2804 12.6572 30.3924 10.5452 30.3924 7.94904C30.3924 5.35285 28.2804 3.24084 25.6842 3.24084Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                      <p class="article-function">Déesse mère</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </main>
 
-    <div class="container">
-      <div class="row">
-        <div class="col-4">
-          <ul>
-            <li>
-              <a href="">Mes favoris</a>
-            </li>
-            <li>
-              <a href="">Dieu du jour</a>
-            </li>
-            <li>
-              <a href="">Dieux populaires</a>
-            </li>
-            <li>
-              <a href="">Politique de confidentialité</a>
-            </li>
-          </ul>
-        </div>
-        <div class="col-2">
-          <ul>
-            <li>
-              <a href="">
-                <img src="vectors/Vector.svg" alt="logo youtube" />
-              </a>
-            </li>
-            <li>
-              <a href="">
-                <img src="vectors/facebook.svg" alt="logo facebook" />
-              </a>
-            </li>
-            <li>
-              <a href="">
-                <img src="vectors/instagram.svg" alt="logo instagram" />
-              </a>
-            </li>
-          </ul>
+    <div class="footer-color">
+      <div class="container">
+        <div class="row">
+          <footer>
+            <div class="footer-nav-logo">
+              <div class="col-8 col-lg-6">
+                <ul class="footer-nav">
+                  <li>
+                    <a href="">Mes favoris</a>
+                  </li>
+                  <li>
+                    <a href="">Dieu du jour</a>
+                  </li>
+                  <li>
+                    <a href="">Dieux populaires</a>
+                  </li>
+                  <li>
+                    <a href="">Politique de confidentialité</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col- 2">
+                <ul class="footer-logos">
+                  <li>
+                    <a href="">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                      >
+                        <path
+                          d="M17.812 5.01699H6.145C3.855 5.01699 2 6.85199 2 9.11599V14.884C2 17.148 3.856 18.984 6.145 18.984H17.812C20.102 18.984 21.957 17.148 21.957 14.884V9.11599C21.957 6.85199 20.101 5.01599 17.812 5.01599V5.01699ZM15.009 12.28L9.552 14.855C9.51872 14.871 9.48192 14.8784 9.44503 14.8763C9.40815 14.8743 9.37237 14.863 9.34103 14.8434C9.3097 14.8239 9.28382 14.7967 9.2658 14.7645C9.24779 14.7322 9.23822 14.6959 9.238 14.659V9.34999C9.23867 9.31286 9.24872 9.27651 9.26722 9.24432C9.28573 9.21212 9.31208 9.18513 9.34382 9.16587C9.37556 9.1466 9.41167 9.13568 9.44877 9.13413C9.48587 9.13258 9.52276 9.14044 9.556 9.15699L15.014 11.892C15.0504 11.9101 15.0809 11.9381 15.102 11.9728C15.1232 12.0075 15.1341 12.0474 15.1336 12.0881C15.1331 12.1287 15.1211 12.1683 15.0991 12.2025C15.077 12.2366 15.0458 12.2638 15.009 12.281V12.28Z"
+                          fill="currentColor"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                      >
+                        <path
+                          d="M9.04598 5.865V8.613H7.03198V11.973H9.04598V21.959H13.18V11.974H15.955C15.955 11.974 16.215 10.363 16.341 8.601H13.197V6.303C13.197 5.96 13.647 5.498 14.093 5.498H16.347V2H13.283C8.94298 2 9.04598 5.363 9.04598 5.865Z"
+                          fill="currentColor"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                      >
+                        <path
+                          d="M16.017 2H7.947C6.37015 2.00185 4.85844 2.62914 3.74353 3.74424C2.62862 4.85933 2.00159 6.37115 2 7.948L2 16.018C2.00185 17.5948 2.62914 19.1066 3.74424 20.2215C4.85933 21.3364 6.37115 21.9634 7.948 21.965H16.018C17.5948 21.9631 19.1066 21.3359 20.2215 20.2208C21.3364 19.1057 21.9634 17.5938 21.965 16.017V7.947C21.9631 6.37015 21.3359 4.85844 20.2208 3.74353C19.1057 2.62862 17.5938 2.00159 16.017 2V2ZM19.957 16.017C19.957 16.5344 19.8551 17.0468 19.6571 17.5248C19.4591 18.0028 19.1689 18.4371 18.803 18.803C18.4371 19.1689 18.0028 19.4591 17.5248 19.6571C17.0468 19.8551 16.5344 19.957 16.017 19.957H7.947C6.90222 19.9567 5.90032 19.5415 5.16165 18.8026C4.42297 18.0638 4.008 17.0618 4.008 16.017V7.947C4.00827 6.90222 4.42349 5.90032 5.16235 5.16165C5.90122 4.42297 6.90322 4.008 7.948 4.008H16.018C17.0628 4.00827 18.0647 4.42349 18.8034 5.16235C19.542 5.90122 19.957 6.90322 19.957 7.948V16.018V16.017Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M11.9819 6.81897C10.6134 6.82109 9.30148 7.36576 8.33385 8.33358C7.36621 9.3014 6.8218 10.6134 6.81995 11.982C6.82153 13.3509 7.36597 14.6633 8.33385 15.6314C9.30172 16.5994 10.614 17.1441 11.9829 17.146C13.352 17.1444 14.6646 16.5998 15.6327 15.6317C16.6008 14.6636 17.1454 13.3511 17.1469 11.982C17.1448 10.6131 16.5999 9.30085 15.6316 8.33316C14.6634 7.36547 13.3509 6.82129 11.9819 6.81997V6.81897ZM11.9819 15.138C11.1452 15.138 10.3427 14.8056 9.75102 14.2139C9.15935 13.6222 8.82695 12.8197 8.82695 11.983C8.82695 11.1462 9.15935 10.3437 9.75102 9.75205C10.3427 9.16037 11.1452 8.82797 11.9819 8.82797C12.8187 8.82797 13.6212 9.16037 14.2129 9.75205C14.8045 10.3437 15.1369 11.1462 15.1369 11.983C15.1369 12.8197 14.8045 13.6222 14.2129 14.2139C13.6212 14.8056 12.8187 15.138 11.9819 15.138Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M17.1559 8.09497C17.8391 8.09497 18.3929 7.54115 18.3929 6.85797C18.3929 6.1748 17.8391 5.62097 17.1559 5.62097C16.4728 5.62097 15.9189 6.1748 15.9189 6.85797C15.9189 7.54115 16.4728 8.09497 17.1559 8.09497Z"
+                          fill="currentColor"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-credit">
+              <p>Atlas Divin @ 2025. Tous droits réservés</p>
+            </div>
+          </footer>
         </div>
       </div>
     </div>

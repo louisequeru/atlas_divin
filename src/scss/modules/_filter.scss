@@ -9,6 +9,7 @@ filter {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  margin-bottom: 40px;
 }
 
 .filter-button {
@@ -23,18 +24,43 @@ filter {
   border-radius: 8px;
 }
 
+.filter-button:hover {
+  cursor: pointer;
+  background-color: var(--color-mode-2);
+}
+
 .filter-blue {
   background-color: var(--blue);
+}
+
+.filter-blue:hover {
+  border: 1px solid var(--blue);
+  color: var(--blue);
 }
 
 .filter-yellow {
   background-color: var(--yellow);
 }
 
+.filter-yellow:hover {
+  border: 1px solid var(--yellow);
+  color: var(--yellow);
+}
+
 .filter-green {
   background-color: var(--green);
 }
 
+.filter-green:hover {
+  border: 1px solid var(--green);
+  color: var(--green);
+}
+
 .filter-red {
   background-color: var(--red);
+}
+
+.filter-red:hover {
+  border: 1px solid var(--red);
+  color: var(--red);
 }

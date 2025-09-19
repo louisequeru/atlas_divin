@@ -13,6 +13,10 @@ ul {
   list-style: none;
 }
 
+body {
+  background-color: var(--color-mode-2);
+}
+
 img,
 video {
   display: block;
@@ -23,6 +27,7 @@ html {
   --yellow: #f8af27;
   --green: #12965d;
   --red: #f82727;
+  --color-button: white;
   --grey-header: #bcbfc3;
   --color-mode: #515050;
   --color-mode-2: white;
@@ -34,8 +39,9 @@ html[data-theme="dark"] {
   --yellow: #f7f43e;
   --green: #76e5b5;
   --red: #f8a7a7;
+  --color-button: #696a6c;
   --grey-header: #696a6c;
-  --color-mode: #fff;
+  --color-mode: #f7f6f6;
   --color-mode-2: #515050;
   --color-mode-3: white;
 }
